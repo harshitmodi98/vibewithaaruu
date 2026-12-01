@@ -386,6 +386,9 @@
     /* collabs */
     .collabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
     .collabs .thumb { aspect-ratio: 16/11; }
+    .collabs .wide { grid-column: span 2; }
+    .collabs .wide .thumb { aspect-ratio: 16/8; }
+    .collabs .wide .thumb img { object-position: center 30%; }
     .plat { display: inline-block; margin-top: 8px; font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--pink); }
     .brands { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; }
     .brands span { padding: 10px 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--glass); font-weight: 800; letter-spacing: -0.01em; color: var(--muted); transition: color .3s, border-color .3s; }
@@ -569,6 +572,7 @@
     }
     @media (max-width: 480px) {
       .series, .collabs, .ig { grid-template-columns: 1fr; }
+      .collabs .wide { grid-column: auto; }
       .bento { grid-template-columns: 1fr 1fr; gap: 10px; }
       .tile { padding: 18px; }
       .tile.wide { grid-column: span 2; }
@@ -707,7 +711,7 @@
     <!-- LOGO CHAIN -->
     <div class="logos-band" aria-label="Brands we have worked with">
       <p class="logos-title">Brands that have vibed with us</p>
-      <div class="logos"><div class="logo-track"><span class="logo"><img src="https://www.google.com/s2/favicons?domain=hollyland.com&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>Hollyland</b></span><span class="logo"><img src="https://www.google.com/s2/favicons?domain=myntra.com&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>Myntra</b></span><span class="logo"><img src="https://www.google.com/s2/favicons?domain=hrxbrand.com&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>HRX</b></span><span class="logo"><img src="https://www.google.com/s2/favicons?domain=campusshoes.com&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>Campus</b></span><span class="logo"><img src="https://www.google.com/s2/favicons?domain=marscosmetics.in&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>MARS Cosmetics</b></span><span class="logo"><img src="https://www.google.com/s2/favicons?domain=blueheavencosmetics.in&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>Blue Heaven</b></span><span class="logo"><i>M</i><b>Mokshima</b></span><span class="logo"><i>B</i><b>Brillare</b></span></div></div>
+      <div class="logos"><div class="logo-track"><span class="logo"><img src="https://www.google.com/s2/favicons?domain=paytm.com&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>Paytm</b></span><span class="logo"><img src="https://www.google.com/s2/favicons?domain=hollyland.com&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>Hollyland</b></span><span class="logo"><img src="https://www.google.com/s2/favicons?domain=myntra.com&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>Myntra</b></span><span class="logo"><img src="https://www.google.com/s2/favicons?domain=hrxbrand.com&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>HRX</b></span><span class="logo"><img src="https://www.google.com/s2/favicons?domain=campusshoes.com&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>Campus</b></span><span class="logo"><img src="https://www.google.com/s2/favicons?domain=marscosmetics.in&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>MARS Cosmetics</b></span><span class="logo"><img src="https://www.google.com/s2/favicons?domain=blueheavencosmetics.in&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>Blue Heaven</b></span><span class="logo"><i>M</i><b>Mokshima</b></span><span class="logo"><i>B</i><b>Brillare</b></span></div></div>
     </div>
 
     <!-- MOST WATCHED -->
@@ -830,6 +834,8 @@
           <p class="reveal">Brands we’ve worked with and products we’ve reviewed on the channel.</p>
         </div>
         <div class="collabs">
+          <a class="card tilt reveal wide" href="https://www.youtube.com/shorts/guZisNKChoo" data-cursor="Play"><div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/guZisNKChoo/oar2.jpg" alt="Paytm month-end cashback short" /></div><span class="pill hot">Paid partnership · Latest</span><div class="meta"><strong>Paytm</strong><small>Month-end struggle? ₹100 cashback on your first UPI payment</small><br /><span class="plat">YouTube short</span></div><span class="glare"></span></a>
+          <a class="card tilt reveal wide" style="--d:.05s" href="https://www.instagram.com/reel/DgZ3E7Yx-7w/" data-cursor="View"><div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/guZisNKChoo/oar2.jpg" alt="Paytm collab reel on Instagram" /></div><span class="pill hot">Paid partnership</span><div class="meta"><strong>Paytm on Instagram</strong><small>Collab reel by @harshittt_modi_ × @vibe.with.aaruu</small><br /><span class="plat">Instagram reel</span></div><span class="glare"></span></a>
           <a class="card tilt reveal" href="https://www.youtube.com/shorts/QCGHhoQ2gDQ" data-cursor="Play"><div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/QCGHhoQ2gDQ/oar2.jpg" alt="" /></div><span class="pill hot">Paid partnership</span><div class="meta"><strong>Mokshima</strong><small>Karungali Hanuman necklace, shot at Jakhu Temple</small><br /><span class="plat">YouTube short</span></div><span class="glare"></span></a>
           <a class="card tilt reveal" style="--d:.05s" href="https://www.youtube.com/shorts/uc8Rbaua3fU" data-cursor="Play"><div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/uc8Rbaua3fU/oar2.jpg" alt="" /></div><span class="pill hot">Collab</span><div class="meta"><strong>Hollyland</strong><small>Lark A1 wireless mic unboxing</small><br /><span class="plat">YouTube + Instagram</span></div><span class="glare"></span></a>
           <a class="card tilt reveal" style="--d:.1s" href="https://www.youtube.com/watch?v=4rHig0QSWt8" data-cursor="Play"><div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/4rHig0QSWt8/maxresdefault.jpg" alt="" /></div><span class="pill">Review</span><div class="meta"><strong>Brillare</strong><small>2% salicylic face wash, honest review</small><br /><span class="plat">YouTube</span></div><span class="glare"></span></a>
