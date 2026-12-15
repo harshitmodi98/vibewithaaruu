@@ -548,6 +548,122 @@
       .logo img, .logo i { width: 30px; height: 30px; }
     }
 
+    /* ===== board directions adapted for the channel ===== */
+    /* 02 · scroll-lit story */
+    .story { height: 230vh; padding: 0; }
+    .story-pin { position: sticky; top: 0; height: 100svh; display: grid; align-items: center; }
+    .story-text { font-family: "Bricolage Grotesque"; font-weight: 800; font-size: clamp(30px, 4.6vw, 66px); letter-spacing: -0.045em; line-height: 1.05; margin: 0; max-width: 24ch; }
+    .story-text .sw { opacity: .12; transition: opacity .35s, filter .35s; }
+    .story-text .sw.on { opacity: 1; }
+    .story-text em { font-style: normal; }
+    .story-text .sw.hl { font-family: "Instrument Serif"; font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+    .story-text .sw.hl.on { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .story-sign { margin: 26px 0 0; font-size: clamp(24px, 2.6vw, 36px); color: var(--muted); opacity: 0; transform: translateY(16px); transition: opacity .6s, transform .6s var(--ease); }
+    .story-sign.on { opacity: 1; transform: none; }
+
+    /* 08 · expanding bento */
+    .vbento { display: grid; grid-template-columns: 1fr 1fr 1fr; grid-template-rows: 250px 250px; gap: 12px; transition: grid-template-columns .6s var(--ease), grid-template-rows .6s var(--ease); }
+    .vb { position: relative; border-radius: var(--r); padding: 24px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; min-width: 0; min-height: 0; outline: none; }
+    .vb .emo { font-size: 34px; line-height: 1; transition: transform .6s var(--ease); }
+    .vb:hover .emo, .vb:focus-visible .emo { transform: rotate(-12deg) scale(1.2); }
+    .vb b { display: block; font-family: "Bricolage Grotesque"; font-weight: 800; font-size: clamp(22px, 2.3vw, 34px); letter-spacing: -0.04em; line-height: 1; margin-bottom: 8px; }
+    .vb p { margin: 0; font-size: 15px; opacity: .82; max-width: 38ch; }
+    .vb.b1 { background: linear-gradient(140deg, #ff5fa2, #ff6f61); color: #1a0c12; }
+    .vb.b2 { background: var(--glass); border: 1px solid var(--line); }
+    .vb.b3 { background: linear-gradient(140deg, #ffb547, #ff8a4c); color: #1a0c12; }
+    .vb.b4 { background: var(--glass); border: 1px solid var(--line); }
+    .vb.b5 { background: linear-gradient(140deg, #b45cff, #6d3bff); color: #fff; }
+    .vb.b6 { background: #d4ff4f; color: #10140a; }
+    .vb:focus-visible { box-shadow: 0 0 0 2px var(--pink); }
+
+    /* 09 · contact sheet wall */
+    .wall-sec .head { margin-bottom: 26px; }
+    .vwall { display: grid; gap: 12px; }
+    .vrow { overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); padding: 10px 0; }
+    .vtrack { display: flex; gap: 12px; width: max-content; animation: vmq var(--dur, 60s) linear infinite; }
+    .vrow.rev .vtrack { animation-direction: reverse; }
+    .vrow:hover .vtrack { animation-play-state: paused; }
+    @keyframes vmq { to { transform: translateX(calc(-50% - 6px)); } }
+    .vt { position: relative; flex: none; display: block; width: clamp(140px, 15vw, 210px); aspect-ratio: 4/5; border-radius: 18px; overflow: hidden; background: #1a141f; border: 1px solid var(--line); transition: transform .45s var(--ease), box-shadow .45s var(--ease), border-color .3s; }
+    .vt img { width: 100%; height: 100%; object-fit: cover; }
+    .vt::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(8,6,11,.9), transparent 55%); }
+    .vt span { position: absolute; z-index: 2; left: 10px; right: 10px; bottom: 10px; font-size: 12px; font-weight: 700; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .vt em { position: absolute; z-index: 2; top: 8px; left: 8px; font-style: normal; font-size: 10px; font-weight: 800; padding: 3px 8px; border-radius: 999px; background: rgba(0,0,0,.55); border: 1px solid rgba(255,255,255,.2); }
+    .vt:hover { transform: scale(1.1); z-index: 2; border-color: var(--pink); box-shadow: 0 24px 50px -16px rgba(255,95,162,.55); }
+
+    /* 18 · printed series index + floating preview */
+    .sindex { border-top: 1px solid var(--line); }
+    .srow { position: relative; display: grid; grid-template-columns: 64px 1fr auto 44px; gap: 20px; align-items: center; padding: 22px 8px; border-bottom: 1px solid var(--line); transition: padding .45s var(--ease), opacity .3s, background .4s; }
+    .sindex:hover .srow { opacity: .35; }
+    .sindex .srow:hover, .sindex .srow:focus-visible { opacity: 1; padding-left: 26px; background: linear-gradient(90deg, rgba(255,95,162,.1), transparent 70%); }
+    .sn { font-family: "Instrument Serif"; font-style: italic; font-size: 30px; color: var(--dim); }
+    .st strong { display: block; font-family: "Bricolage Grotesque"; font-weight: 800; font-size: clamp(26px, 3.8vw, 54px); letter-spacing: -0.045em; line-height: 1; }
+    .st strong i { font-style: normal; font-size: .7em; }
+    .st small { display: block; margin-top: 6px; color: var(--muted); font-size: 14px; }
+    .scount { padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line-2); font-size: 12px; font-weight: 800; color: var(--muted); white-space: nowrap; }
+    .sa { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--line-2); transition: transform .5s var(--ease), background .3s, color .3s; }
+    .srow:hover .sa { transform: rotate(-45deg); background: var(--ink); color: var(--bg); }
+    .srow.all .st strong { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .sthumb { display: none; }
+    .spv { position: fixed; left: 0; top: 0; z-index: 90; width: 300px; aspect-ratio: 16/10; border-radius: 18px; overflow: hidden; pointer-events: none; opacity: 0; transition: opacity .25s; box-shadow: 0 40px 80px -24px rgba(0,0,0,.85), 0 0 0 1px rgba(255,255,255,.15); will-change: transform; background: #1a141f; }
+    .spv.on { opacity: 1; }
+    .spv img { width: 100%; height: 100%; object-fit: cover; }
+    .spv span { position: absolute; left: 10px; bottom: 10px; font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 999px; background: var(--grad); color: #1a0c12; }
+
+    /* 12 · sticker playground in the finale */
+    .finale { position: relative; overflow: hidden; padding-bottom: clamp(200px, 22vw, 260px); }
+    .finale .wrap { position: relative; z-index: 2; pointer-events: none; }
+    .finale .wrap a, .finale .wrap button { pointer-events: auto; }
+    .stickers { position: absolute; inset: 0; z-index: 1; }
+    .stk { position: absolute; left: 0; top: 0; padding: 12px 18px; font: 800 16px Figtree, sans-serif; border-radius: 999px; border: 2.5px solid #1a0c12; cursor: grab; user-select: none; touch-action: none; white-space: nowrap; will-change: transform; box-shadow: 0 10px 24px -10px rgba(0,0,0,.6); }
+    .stk:active { cursor: grabbing; }
+    .stk.circle { border-radius: 50%; width: 96px; height: 96px; display: grid; place-items: center; padding: 0; text-align: center; white-space: normal; line-height: 1.1; font-size: 14px; }
+    .stk.sq { border-radius: 10px; }
+    .drop-btn { margin-top: 18px; border: 1px solid var(--line-2); background: var(--glass); color: var(--ink); padding: 10px 18px; border-radius: 999px; font-weight: 800; cursor: pointer; backdrop-filter: blur(8px); transition: background .3s, border-color .3s; }
+    .drop-btn:hover { border-color: var(--pink); background: rgba(255,95,162,.1); }
+    .sticker-hint { font-size: 13px !important; color: var(--dim) !important; margin: 10px auto 0 !important; }
+
+    /* 20 · videos open in place */
+    .vbox { position: fixed; inset: 0; z-index: 180; display: grid; place-items: center; padding: 16px; }
+    .vbox[hidden] { display: none; }
+    .vbox-bg { position: absolute; inset: 0; background: rgba(8,6,11,.8); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); opacity: 0; transition: opacity .45s; }
+    .vbox.open .vbox-bg { opacity: 1; }
+    .vbox-panel { position: relative; width: var(--w, 900px); border-radius: 24px; overflow: hidden; background: var(--bg-2); box-shadow: 0 40px 120px -20px rgba(0,0,0,.9), 0 0 0 1px rgba(255,255,255,.14); transform-origin: 0 0; transition: opacity .3s; }
+    .vbox-frame { aspect-ratio: var(--ar, 16/9); background: #000 center/cover no-repeat; position: relative; }
+    .vbox-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .vbox-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 14px; padding: 12px 14px; }
+    .vbox-bar strong { font-size: 15px; min-width: 0; flex: 1 1 200px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .vbox-actions { display: flex; gap: 8px; align-items: center; }
+    .vbox-close { flex: none; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,.35); background: rgba(0,0,0,.55); color: #fff; cursor: pointer; font-size: 16px; backdrop-filter: blur(8px); }
+    .vbox-close:hover { background: var(--red); }
+    body.modal { overflow: hidden; }
+    .cursor, .cursor-ring { z-index: 210; }
+
+    @media (max-width: 820px) {
+      .vbento { grid-template-columns: 1fr 1fr; grid-template-rows: none; grid-auto-rows: minmax(190px, auto); }
+      .srow { grid-template-columns: 76px 1fr 36px; gap: 14px; padding: 14px 4px; }
+      .sindex .srow:hover { padding-left: 4px; }
+      .sindex:hover .srow { opacity: 1; }
+      .sn, .scount { display: none; }
+      .sthumb { display: block; width: 76px; height: 56px; border-radius: 12px; object-fit: cover; }
+      .srow.all { grid-template-columns: 1fr 36px; }
+      .sa { width: 36px; height: 36px; }
+      .story { height: 200vh; }
+      .stk { font-size: 14px; padding: 10px 14px; }
+      .stk.circle { width: 80px; height: 80px; font-size: 12px; }
+    }
+    @media (max-width: 480px) {
+      .vbento { grid-template-columns: 1fr; }
+      .vt { width: 128px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .story { height: auto; }
+      .story-pin { position: static; height: auto; padding: 100px 0; }
+      .story-text .sw { opacity: 1 !important; }
+      .story-sign { opacity: 1 !important; transform: none !important; }
+      .vrow { overflow-x: auto; }
+    }
+
     /* ---------- responsive ---------- */
     @media (max-width: 1000px) {
       .series, .collabs, .ig { grid-template-columns: repeat(2, 1fr); }
@@ -820,6 +936,17 @@
       </div>
     </section>
 
+    <!-- WALL OF VIBES -->
+    <section id="wall" class="wall-sec">
+      <div class="wrap">
+        <div class="head">
+          <div><div class="tag">Contact sheet</div><h2 class="split">The wall of <span class="serif">vibes.</span></h2></div>
+          <p class="reveal">Every trip, short and surprise, all moving at once. Hover a row to stop it, tap any frame to play it right here.</p>
+        </div>
+      </div>
+      <div class="vwall reveal" id="vwall"></div>
+    </section>
+
     <!-- SERIES -->
     <section id="series">
       <div class="wrap">
@@ -827,18 +954,20 @@
           <div><div class="tag">Playlists</div><h2 class="split">Binge a <span class="serif">series.</span></h2></div>
           <p class="reveal">Every trip and story, in order. Start from episode one.</p>
         </div>
-        <div class="series">
-          <a class="card tilt reveal" href="https://www.youtube.com/playlist?list=PLYu0SerSIv-I" data-cursor="Binge"><div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/CEy6gMPDEC0/maxresdefault.jpg" alt="" /><span class="vcount">▶ 5 videos</span></div><div class="meta"><strong>XUV 7XO Ownership Diaries 🚘</strong><small>Delivery, service, fuel cost</small></div><span class="glare"></span></a>
-          <a class="card tilt reveal" style="--d:.05s" href="https://www.youtube.com/playlist?list=PLNG0zUlA3Mzs" data-cursor="Binge"><div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/52quDx40ugs/oar2.jpg" alt="" /><span class="vcount">▶ 4 videos</span></div><div class="meta"><strong>Himachal Trip 🏔️</strong><small>Shimla, Narkanda, Kinnaur</small></div><span class="glare"></span></a>
-          <a class="card tilt reveal" style="--d:.1s" href="https://www.youtube.com/playlist?list=PLU1E5PNIcMAc" data-cursor="Binge"><div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/rkqyRF57fB4/maxresdefault.jpg" alt="" /><span class="vcount">▶ 4 videos</span></div><div class="meta"><strong>Bali Trip 🇮🇩</strong><small>Our first trip abroad</small></div><span class="glare"></span></a>
-          <a class="card tilt reveal" style="--d:.15s" href="https://www.youtube.com/playlist?list=PLPEhsESUDODs" data-cursor="Binge"><div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/PDvlwdV8BAE/oar2.jpg" alt="" /><span class="vcount">▶ 5 videos</span></div><div class="meta"><strong>iPhone 17 Surprise Series 📱</strong><small>Part 1 to the full story</small></div><span class="glare"></span></a>
-          <a class="card tilt reveal" href="https://www.youtube.com/playlist?list=PLItTuPRdDVkg" data-cursor="Binge"><div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/cGvbLoOb6uc/maxresdefault.jpg" alt="" /><span class="vcount">▶ 5 videos</span></div><div class="meta"><strong>Hyderabad Travel 📍</strong><small>Temples, road trips, festivals</small></div><span class="glare"></span></a>
-          <a class="card tilt reveal" style="--d:.05s" href="https://www.youtube.com/playlist?list=PLJp2jWKcQPP4" data-cursor="Binge"><div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/f0KftHTgdsQ/maxresdefault.jpg" alt="" /><span class="vcount">▶ 3 videos</span></div><div class="meta"><strong>Indore Vlogs ❤️</strong><small>Cricket, trips, family masti</small></div><span class="glare"></span></a>
-          <a class="card tilt reveal" style="--d:.1s" href="https://www.youtube.com/playlist?list=PLMgxbn4LE_rw" data-cursor="Binge"><div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/IUqYtr4QdH4/oar2.jpg" alt="" /><span class="vcount">▶ 4 videos</span></div><div class="meta"><strong>Indian Festivals 🪔</strong><small>Navratri, Dussehra, Diwali</small></div><span class="glare"></span></a>
-          <a class="card all reveal" style="--d:.15s" href="https://www.youtube.com/@VibeWithAaruu/playlists"><b>All playlists</b><small>Weddings, reviews and more</small><span class="circ">→</span></a>
+        <div class="sindex" id="sindex">
+          <a class="srow reveal" style="--d:0.00s" href="https://www.youtube.com/playlist?list=PLYu0SerSIv-I" data-img="https://i.ytimg.com/vi/CEy6gMPDEC0/maxresdefault.jpg" data-count="5 videos"><span class="sn">01</span><img class="sthumb" loading="lazy" src="https://i.ytimg.com/vi/CEy6gMPDEC0/maxresdefault.jpg" alt="" /><span class="st"><strong>XUV 7XO Ownership Diaries <i>🚘</i></strong><small>Delivery, service, fuel cost</small></span><span class="scount">▶ 5 videos</span><span class="sa" aria-hidden="true">→</span></a>
+          <a class="srow reveal" style="--d:0.04s" href="https://www.youtube.com/playlist?list=PLNG0zUlA3Mzs" data-img="https://i.ytimg.com/vi/52quDx40ugs/oar2.jpg" data-count="4 videos"><span class="sn">02</span><img class="sthumb" loading="lazy" src="https://i.ytimg.com/vi/52quDx40ugs/oar2.jpg" alt="" /><span class="st"><strong>Himachal Trip <i>🏔️</i></strong><small>Shimla, Narkanda, Kinnaur</small></span><span class="scount">▶ 4 videos</span><span class="sa" aria-hidden="true">→</span></a>
+          <a class="srow reveal" style="--d:0.08s" href="https://www.youtube.com/playlist?list=PLU1E5PNIcMAc" data-img="https://i.ytimg.com/vi/rkqyRF57fB4/maxresdefault.jpg" data-count="4 videos"><span class="sn">03</span><img class="sthumb" loading="lazy" src="https://i.ytimg.com/vi/rkqyRF57fB4/maxresdefault.jpg" alt="" /><span class="st"><strong>Bali Trip <i>🇮🇩</i></strong><small>Our first trip abroad</small></span><span class="scount">▶ 4 videos</span><span class="sa" aria-hidden="true">→</span></a>
+          <a class="srow reveal" style="--d:0.12s" href="https://www.youtube.com/playlist?list=PLPEhsESUDODs" data-img="https://i.ytimg.com/vi/PDvlwdV8BAE/oar2.jpg" data-count="5 videos"><span class="sn">04</span><img class="sthumb" loading="lazy" src="https://i.ytimg.com/vi/PDvlwdV8BAE/oar2.jpg" alt="" /><span class="st"><strong>iPhone 17 Surprise Series <i>📱</i></strong><small>Part 1 to the full story</small></span><span class="scount">▶ 5 videos</span><span class="sa" aria-hidden="true">→</span></a>
+          <a class="srow reveal" style="--d:0.16s" href="https://www.youtube.com/playlist?list=PLItTuPRdDVkg" data-img="https://i.ytimg.com/vi/cGvbLoOb6uc/maxresdefault.jpg" data-count="5 videos"><span class="sn">05</span><img class="sthumb" loading="lazy" src="https://i.ytimg.com/vi/cGvbLoOb6uc/maxresdefault.jpg" alt="" /><span class="st"><strong>Hyderabad Travel <i>📍</i></strong><small>Temples, road trips, festivals</small></span><span class="scount">▶ 5 videos</span><span class="sa" aria-hidden="true">→</span></a>
+          <a class="srow reveal" style="--d:0.20s" href="https://www.youtube.com/playlist?list=PLJp2jWKcQPP4" data-img="https://i.ytimg.com/vi/f0KftHTgdsQ/maxresdefault.jpg" data-count="3 videos"><span class="sn">06</span><img class="sthumb" loading="lazy" src="https://i.ytimg.com/vi/f0KftHTgdsQ/maxresdefault.jpg" alt="" /><span class="st"><strong>Indore Vlogs <i>❤️</i></strong><small>Cricket, trips, family masti</small></span><span class="scount">▶ 3 videos</span><span class="sa" aria-hidden="true">→</span></a>
+          <a class="srow reveal" style="--d:0.24s" href="https://www.youtube.com/playlist?list=PLMgxbn4LE_rw" data-img="https://i.ytimg.com/vi/IUqYtr4QdH4/oar2.jpg" data-count="4 videos"><span class="sn">07</span><img class="sthumb" loading="lazy" src="https://i.ytimg.com/vi/IUqYtr4QdH4/oar2.jpg" alt="" /><span class="st"><strong>Indian Festivals <i>🪔</i></strong><small>Navratri, Dussehra, Diwali</small></span><span class="scount">▶ 4 videos</span><span class="sa" aria-hidden="true">→</span></a>
+          <a class="srow all reveal" href="https://www.youtube.com/@VibeWithAaruu/playlists"><span class="sn">✦</span><span class="st"><strong>All playlists</strong><small>Weddings, reviews and more</small></span><span class="scount">YouTube</span><span class="sa" aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
+
+    <div class="spv" id="spv" aria-hidden="true"><img alt="" /><span></span></div>
 
     <!-- COLLABS -->
     <section id="collab">
@@ -849,14 +978,14 @@
         </div>
         <div class="collabs">
           <div class="card feat-collab reveal">
-            <a class="fc-thumb" href="https://www.youtube.com/shorts/guZisNKChoo" data-cursor="Play"><img loading="lazy" src="paytm.jpg" alt="Aarushi in the Paytm ₹100 cashback collab" /><span class="pill hot">Paid partnership · Latest</span></a>
+            <a data-title="Paytm: month-end ₹100 cashback" class="fc-thumb" href="https://www.youtube.com/shorts/guZisNKChoo" data-cursor="Play"><img loading="lazy" src="paytm.jpg" alt="Aarushi in the Paytm ₹100 cashback collab" /><span class="pill hot">Paid partnership · Latest</span></a>
             <div class="fc-body">
               <span class="fc-brand"><img src="https://www.google.com/s2/favicons?domain=paytm.com&amp;sz=128" alt="" referrerpolicy="no-referrer" /> Paytm</span>
               <h3>Month-end struggle? ₹100 cashback on your first UPI payment.</h3>
               <p>A relatable month-end skit with a natural Paytm UPI integration: scan, pay, done in seconds, and ₹100 cashback on the first transaction. Published as a YouTube Short and an Instagram collab reel.</p>
               <div class="fc-tags"><span>YouTube Short</span><span>Instagram collab reel</span><span>Fintech · UPI</span></div>
               <div class="cta">
-                <a class="btn sub magnetic" href="https://www.youtube.com/shorts/guZisNKChoo">▶ Watch on YouTube</a>
+                <a data-title="Paytm: month-end ₹100 cashback" class="btn sub magnetic" href="https://www.youtube.com/shorts/guZisNKChoo">▶ Watch on YouTube</a>
                 <a class="btn ghost magnetic" href="https://www.instagram.com/reel/DgZ3E7Yx-7w/">Watch on Instagram <span class="arrow">→</span></a>
               </div>
             </div>
@@ -980,24 +1109,39 @@
       </div>
     </section>
 
-    <!-- ABOUT -->
+    <!-- STORY (scroll-lit sentence) -->
+    <section id="story" class="story" aria-label="Our story">
+      <div class="story-pin">
+        <div class="wrap">
+          <div class="tag">Our story</div>
+          <p class="story-text" id="storyText">We’re Aarushi and Harshit, a married couple from <em>Indore</em>. We film the <em>road trips</em>, the <em>festivals</em>, the <em>surprises</em> and the silly bits in between, and post them the way they <em>really happened.</em></p>
+          <p class="story-sign" id="storySign"><span class="serif">— Aarushi &amp; Harshit</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT (expanding bento) -->
     <section id="about">
       <div class="wrap">
         <div class="head">
           <div><div class="tag">The vibe</div><h2 class="split">What you’ll <span class="serif">find.</span></h2></div>
-          <p class="reveal">From the channel, in our own words.</p>
+          <p class="reveal">From the channel, in our own words. Point at a tile to open it up.</p>
         </div>
-        <div class="about">
-          <article class="tile reveal"><span class="num grad-text">01</span><span class="emo">💞</span><h3>Real couple moments</h3><p>Surprises, little drives and everyday fun. Including the high-maintenance things in Harshit’s life.</p></article>
-          <article class="tile reveal" style="--d:.08s"><span class="num grad-text">02</span><span class="emo">✈️</span><h3>Travel and road trips</h3><p>Bali, Himachal, Hyderabad, temples and trips with our XUV 7XO, with costs and tips you can use.</p></article>
-          <article class="tile reveal" style="--d:.16s"><span class="num grad-text">03</span><span class="emo">🪔</span><h3>Festivals and relatable life</h3><p>Garba, Dussehra, Diwali safai, EMIs and the “that’s so me” moments. No filter, no pretend.</p></article>
+        <div class="vbento reveal" id="vbento">
+          <article class="vb b1" tabindex="0"><span class="emo">💞</span><div><b>Real couple moments</b><p>Surprises, little drives and everyday fun. Including the high-maintenance things in Harshit’s life.</p></div></article>
+          <article class="vb b2" tabindex="0"><span class="emo">✈️</span><div><b>Travel and road trips</b><p>Bali, Himachal, Hyderabad, temples and trips with our XUV 7XO, with costs and tips you can use.</p></div></article>
+          <article class="vb b3" tabindex="0"><span class="emo">🪔</span><div><b>Festivals and relatable life</b><p>Garba, Dussehra, Diwali safai, EMIs and the “that’s so me” moments. No filter, no pretend.</p></div></article>
+          <article class="vb b4" tabindex="0"><span class="emo">📍</span><div><b>Home base: Indore</b><p>Madhya Pradesh. Holkar Stadium match days, Janapav trips and family masti.</p></div></article>
+          <article class="vb b5" tabindex="0"><span class="emo">🚘</span><div><b>Our ride: XUV 7XO</b><p>Galaxy Grey, and the star of its own ownership diaries series.</p></div></article>
+          <article class="vb b6" tabindex="0"><span class="emo">🗣️</span><div><b>Hindi + English</b><p>We talk on camera the way we talk at home.</p></div></article>
         </div>
       </div>
     </section>
 
     <!-- FINALE -->
-    <section class="finale">
+    <section class="finale" id="finale">
       <div class="orb" aria-hidden="true"></div>
+      <div class="stickers" id="stickers" aria-hidden="true"></div>
       <div class="wrap">
         <h2 class="split">Come <span class="serif">vibe</span> with us.</h2>
         <p class="reveal">Join <span data-stat="subs">66.9K</span>+ people who already subscribed. New vlogs every week and new shorts almost every day. Turn the bell on 🔔 so the next one finds you.</p>
@@ -1005,6 +1149,8 @@
           <svg class="yt" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
           Subscribe to Vibe With Aaruu
         </a>
+        <div><button class="drop-btn" id="dropBtn" type="button">Drop more stickers 🎉</button></div>
+        <p class="sticker-hint">Psst, grab a sticker and throw it.</p>
       </div>
     </section>
   </main>
@@ -1020,6 +1166,20 @@
   </footer>
 
   <a class="m-sub" id="mSub" href="https://www.youtube.com/@VibeWithAaruu?sub_confirmation=1">▶ Subscribe on YouTube</a>
+  <div class="vbox" id="vbox" hidden role="dialog" aria-modal="true" aria-label="Video player">
+    <div class="vbox-bg" data-close></div>
+    <div class="vbox-panel" id="vboxPanel">
+      <div class="vbox-frame" id="vboxFrame"></div>
+      <div class="vbox-bar">
+        <strong id="vboxTitle"></strong>
+        <div class="vbox-actions">
+          <a class="btn ghost small" id="vboxOpen" href="#" target="_blank" rel="noopener">Open on YouTube ↗</a>
+          <a class="btn sub small" href="https://www.youtube.com/@VibeWithAaruu?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
+          <button class="vbox-close" id="vboxClose" aria-label="Close video" data-close>✕</button>
+        </div>
+      </div>
+    </div>
+  </div>
   <div class="toast" id="toast" role="status" aria-live="polite">Copied ✓</div>
 
   <script>
@@ -1236,6 +1396,7 @@
           if (!img.dataset.fallback) { img.dataset.fallback = '1'; img.src = img.src.replace(/oar2\.jpg$/, 'hqdefault.jpg'); }
         }));
         updateReel();
+        if (typeof buildWall === 'function') buildWall(vids);
       }
     };
     (async () => {
@@ -1260,6 +1421,239 @@
       toast.textContent = 'Opening your email app ✉️'; toast.classList.add('show');
       clearTimeout(toast._t); toast._t = setTimeout(() => toast.classList.remove('show'), 2200);
     });
+
+    // ===== board directions adapted for the channel =====
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+    const lerp = (a, b, t) => a + (b - a) * t;
+    // run a frame loop only while its element is on screen
+    const loops = [];
+    const loopIO = new IntersectionObserver((es) => es.forEach((e) => { if (e.target._loop) e.target._loop.on = e.isIntersecting; }), { rootMargin: '150px' });
+    const onFrame = (el, fn) => { const o = { fn, on: false }; el._loop = o; loops.push(o); loopIO.observe(el); };
+    (function tick(t) { for (const o of loops) if (o.on) { try { o.fn(t); } catch (err) { o.on = false; } } requestAnimationFrame(tick); })(0);
+
+    // thumbnails anywhere (incl. ones built later): fall back when a size is missing
+    document.addEventListener('error', (e) => {
+      const img = e.target;
+      if (img.tagName === 'IMG' && /i\.ytimg\.com/.test(img.src) && !img.dataset.fb) {
+        img.dataset.fb = '1'; img.src = img.src.replace(/(maxresdefault|oar2|oardefault)\.jpg$/, 'hqdefault.jpg');
+      }
+    }, true);
+
+    // ---- 20 · play videos in place: the tile grows into a player ----
+    const vbox = $('#vbox'), vpanel = $('#vboxPanel'), vframe = $('#vboxFrame');
+    const ytRe = /youtube\.com\/(?:shorts\/|watch\?v=)([\w-]{11})/;
+    let vOpener = null, vTimer = 0;
+    const titleOf = (a) => (a.dataset.title || (a.querySelector('h3, strong') || a.querySelector('.cap, .vt span') || {}).textContent || a.querySelector('img')?.alt || 'Vibe With Aaruu').replace(/\s+/g, ' ').trim();
+    const openVideo = (a, id, isShort) => {
+      vOpener = a;
+      const vh = innerHeight, vw = innerWidth;
+      const w = isShort ? Math.min(vw - 32, (vh - 150) * 9 / 16, 420) : Math.min(vw - 32, (vh - 120) * 16 / 9, 1100);
+      vpanel.style.setProperty('--w', w + 'px');
+      vpanel.style.setProperty('--ar', isShort ? '9/16' : '16/9');
+      const img = a.querySelector('img');
+      vframe.innerHTML = '';
+      vframe.style.backgroundImage = img ? `url("${img.currentSrc || img.src}")` : '';
+      $('#vboxTitle').textContent = titleOf(a);
+      $('#vboxOpen').href = a.href;
+      vbox.hidden = false; document.body.classList.add('modal');
+      const to = vpanel.getBoundingClientRect(), from = (img || a).getBoundingClientRect();
+      if (!reduce && from.width) {
+        vpanel.style.transition = 'none';
+        vpanel.style.transform = `translate(${from.left - to.left}px, ${from.top - to.top}px) scale(${from.width / to.width}, ${from.height / to.height})`;
+        vpanel.getBoundingClientRect();
+        requestAnimationFrame(() => {
+          vpanel.style.transition = 'transform .65s cubic-bezier(.2,.8,.2,1), opacity .3s';
+          vpanel.style.transform = 'none';
+        });
+      }
+      requestAnimationFrame(() => vbox.classList.add('open'));
+      clearTimeout(vTimer);
+      vTimer = setTimeout(() => {
+        vframe.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1&modestbranding=1" title="${esc(titleOf(a))}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+      }, reduce ? 0 : 420);
+      $('#vboxClose').focus({ preventScroll: true });
+    };
+    const closeVideo = () => {
+      if (vbox.hidden) return;
+      clearTimeout(vTimer);
+      vbox.classList.remove('open');
+      vpanel.style.transition = 'transform .35s cubic-bezier(.2,.8,.2,1), opacity .3s';
+      vpanel.style.transform = 'scale(.94)'; vpanel.style.opacity = '0';
+      setTimeout(() => {
+        vbox.hidden = true; vframe.innerHTML = '';
+        vpanel.style.transform = ''; vpanel.style.opacity = ''; vpanel.style.transition = '';
+        document.body.classList.remove('modal');
+        if (vOpener) vOpener.focus({ preventScroll: true });
+      }, reduce ? 0 : 320);
+    };
+    document.addEventListener('click', (e) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const a = e.target.closest('a[href]');
+      if (!a || a.closest('.vbox')) return;
+      const m = a.href.match(ytRe);
+      if (!m) return;
+      e.preventDefault();
+      openVideo(a, m[1], a.href.includes('/shorts/'));
+    });
+    vbox.addEventListener('click', (e) => { if (e.target.closest('[data-close]')) closeVideo(); });
+    addEventListener('keydown', (e) => { if (e.key === 'Escape') closeVideo(); });
+
+    // ---- 09 · the wall of vibes (contact sheet) ----
+    const WALL = [
+      ['kun62Sz8o5o', 1, 'Quit your 9-to-5, come to the mountains'], ['CEy6gMPDEC0', 0, 'XUV 7XO first service'], ['AUoMR9zm7pA', 1, 'A mother’s sacrifice'],
+      ['rkqyRF57fB4', 0, '3 places in Bali beyond the beaches'], ['krchCujadJk', 1, 'Do you trust me? 😂'], ['B5wpAdjEcB4', 1, 'Our first international flight'],
+      ['L0aOG0K_DVk', 0, 'XUV 7XO delivery: parents’ reaction'], ['52quDx40ugs', 1, 'Salary aate hi pahadon mein'], ['7l2O_Bl3BAs', 1, 'Bali’s sacred cleansing ritual'],
+      ['f0KftHTgdsQ', 0, 'IND vs WI at Holkar Stadium'], ['1IV5VMACwg8', 1, 'Galaxy Grey looks stunning'], ['r9ecvZ1LzsM', 1, 'iPhone surprise 🥺'],
+      ['c6rJJGntyNI', 0, 'Janapav family road trip'], ['Ap_QSd28soA', 1, 'My favourite co-passenger ❤️'], ['TLynPbG0J0k', 1, 'iPhone gift ki asli kahani'],
+      ['cGvbLoOb6uc', 0, 'Hyderabad to Srisailam road trip'], ['uwVQSVI1Ehk', 1, 'EMI, Karwa Chauth & Diwali at once'], ['QCGHhoQ2gDQ', 1, 'Mokshima × Jakhu Temple'],
+      ['4rHig0QSWt8', 0, 'Brillare face wash review'], ['uc8Rbaua3fU', 1, 'Hollyland Lark A1 unboxing'], ['IUqYtr4QdH4', 1, 'Festival vibes 🪔'],
+      ['ah9kLAfMPb0', 0, 'MARS Fantasy palette review'], ['PDvlwdV8BAE', 1, 'iPhone 17 surprise'], ['guZisNKChoo', 1, 'Paytm ₹100 cashback'],
+      ['fpIZEMr5Vpw', 0, 'Blue Heaven under ₹99'], ['qKnEqYeM85k', 1, 'HRX joggers in 10 minutes'], ['TE1wmRavCnA', 1, 'Campus sneakers review'],
+    ];
+    const vwall = $('#vwall');
+    const buildWall = (latest = []) => {
+      const seen = new Set(), items = [];
+      latest.forEach((v) => { if (!seen.has(v.id)) { seen.add(v.id); items.push([v.id, v.short ? 1 : 0, v.title, Date.now() - new Date(v.published) < 3 * 864e5]); } });
+      WALL.forEach((w) => { if (!seen.has(w[0])) { seen.add(w[0]); items.push(w); } });
+      const rows = [[], [], []];
+      items.forEach((it, i) => rows[i % 3].push(it));
+      vwall.innerHTML = rows.map((r, k) => {
+        const tiles = r.map(([id, sh, t, isNew]) => {
+          const url = sh ? `https://www.youtube.com/shorts/${id}` : `https://www.youtube.com/watch?v=${id}`;
+          const img = sh ? `https://i.ytimg.com/vi/${id}/oar2.jpg` : `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
+          return `<a class="vt" href="${url}" data-cursor="Play"><img loading="lazy" src="${img}" alt="" /><em>${isNew ? 'New' : sh ? 'Short' : 'Vlog'}</em><span>${esc(t)}</span></a>`;
+        }).join('');
+        return `<div class="vrow${k % 2 ? ' rev' : ''}"><div class="vtrack" style="--dur:${[64, 78, 70][k]}s">${tiles}${tiles.replace(/<a /g, '<a tabindex="-1" aria-hidden="true" ')}</div></div>`;
+      }).join('');
+    };
+    buildWall();
+
+    // ---- 18 · series index with a preview that follows the cursor ----
+    const sindex = $('#sindex'), spv = $('#spv');
+    if (fine && !reduce) {
+      const pimg = $('img', spv), plab = $('span', spv);
+      let tx = 0, ty = 0, x = 0, y = 0, show = false;
+      $$('.srow[data-img]', sindex).forEach((row) => row.addEventListener('pointerenter', () => {
+        if (pimg.getAttribute('src') !== row.dataset.img) pimg.src = row.dataset.img;
+        plab.textContent = '▶ ' + row.dataset.count; show = true; spv.classList.add('on');
+      }));
+      $$('.srow.all', sindex).forEach((row) => row.addEventListener('pointerenter', () => { show = false; spv.classList.remove('on'); }));
+      sindex.addEventListener('pointermove', (e) => { tx = e.clientX; ty = e.clientY; });
+      sindex.addEventListener('pointerleave', () => { show = false; spv.classList.remove('on'); });
+      onFrame(sindex, () => {
+        const px = x; x = lerp(x, tx, .16); y = lerp(y, ty, .16);
+        const vx = clamp((x - px) * .6, -14, 14);
+        spv.style.transform = `translate(${x + 28}px, ${y - spv.offsetHeight / 2}px) rotate(${vx}deg)`;
+        if (!show) spv.classList.remove('on');
+      });
+    }
+
+    // ---- 02 · story sentence lights up as you scroll ----
+    const story = $('#story'), storyText = $('#storyText'), storySign = $('#storySign');
+    (() => {
+      const words = [];
+      const wrap = (node, hl) => [...node.childNodes].forEach((n) => {
+        if (n.nodeType === 3) {
+          const frag = document.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach((part) => {
+            if (!part) return;
+            if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); return; }
+            const sp = document.createElement('span'); sp.className = 'sw' + (hl ? ' hl' : ''); sp.textContent = part; words.push(sp); frag.appendChild(sp);
+          });
+          n.replaceWith(frag);
+        } else wrap(n, hl || n.tagName === 'EM');
+      });
+      wrap(storyText, false);
+      if (reduce) { words.forEach((w) => w.classList.add('on')); storySign.classList.add('on'); return; }
+      const upd = () => {
+        const r = story.getBoundingClientRect(), max = r.height - innerHeight;
+        const p = max > 0 ? clamp(-r.top / max, 0, 1) : 1;
+        const n = Math.round(p * words.length * 1.25);
+        words.forEach((w, i) => w.classList.toggle('on', i < n));
+        storySign.classList.toggle('on', p > .82);
+      };
+      let raf = 0;
+      addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; upd(); }); }, { passive: true });
+      upd();
+    })();
+
+    // ---- 08 · the bento gives room to whatever you point at ----
+    const vbento = $('#vbento');
+    const bentoWide = matchMedia('(min-width: 821px)');
+    const setBento = (i) => {
+      if (!bentoWide.matches || reduce) { vbento.style.gridTemplateColumns = ''; vbento.style.gridTemplateRows = ''; return; }
+      const c = ['1fr', '1fr', '1fr'], r = ['250px', '250px'];
+      if (i != null) { c[i % 3] = '2.1fr'; r[Math.floor(i / 3)] = '310px'; }
+      vbento.style.gridTemplateColumns = c.join(' '); vbento.style.gridTemplateRows = r.join(' ');
+    };
+    $$('.vb', vbento).forEach((b, i) => { b.addEventListener('pointerenter', () => setBento(i)); b.addEventListener('focus', () => setBento(i)); });
+    vbento.addEventListener('pointerleave', () => setBento(null));
+    bentoWide.addEventListener('change', () => setBento(null));
+
+    // ---- 12 · sticker playground in the finale ----
+    const finale = $('#finale'), stickerBox = $('#stickers');
+    const SL = ['chai first ☕', 'Himachal 🏔️', 'XUV 7XO', 'Garba nights', 'Bali 🌴', 'Indore ❤️', 'new vlog weekly', 'subscribe!', 'road trip?', 'no filter', '66.9K fam', 'shorts daily', 'Diwali safai 🧹', 'say hi 👋'];
+    const SC = [['#ff5fa2', '#1a0c12'], ['#ffb547', '#1a0c12'], ['#b45cff', '#fff'], ['#d4ff4f', '#10140a'], ['#fff7f0', '#1a0c12'], ['#ff2d55', '#fff'], ['#3ddc84', '#10140a']];
+    const STK = [];
+    let grab = null, gox = 0, goy = 0, glx = 0, gly = 0, dropped = false;
+    const addSticker = (i) => {
+      const el = document.createElement('div');
+      el.className = 'stk ' + ['', 'circle', 'sq'][i % 3];
+      const c = SC[i % SC.length]; el.style.background = c[0]; el.style.color = c[1];
+      el.textContent = SL[i % SL.length];
+      stickerBox.appendChild(el);
+      const W = finale.clientWidth;
+      const s = { el, w: el.offsetWidth, h: el.offsetHeight, x: Math.random() * Math.max(20, W - el.offsetWidth - 20) + 10, y: -120 - Math.random() * 500, vx: (Math.random() - .5) * 6, vy: 0, r: (Math.random() - .5) * 30 };
+      if (reduce) { s.y = finale.clientHeight - s.h - 10 - Math.random() * 60; }
+      STK.push(s);
+      el.addEventListener('pointerdown', (e) => {
+        grab = s; const r = finale.getBoundingClientRect();
+        gox = e.clientX - r.left - s.x; goy = e.clientY - r.top - s.y; glx = e.clientX; gly = e.clientY;
+        el.setPointerCapture(e.pointerId); el.style.zIndex = 20 + STK.length; e.preventDefault();
+      });
+      el.addEventListener('pointermove', (e) => {
+        if (grab !== s) return;
+        const r = finale.getBoundingClientRect();
+        s.x = e.clientX - r.left - gox; s.y = e.clientY - r.top - goy;
+        s.vx = (e.clientX - glx) * .9; s.vy = (e.clientY - gly) * .9; glx = e.clientX; gly = e.clientY;
+      });
+      const up = () => { if (grab === s) grab = null; };
+      el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up);
+      s.el.style.transform = `translate(${s.x}px, ${s.y}px) rotate(${s.r}deg)`;
+    };
+    const dropSome = (n) => { for (let k = 0; k < n && STK.length < 26; k++) addSticker(STK.length); };
+    new IntersectionObserver((es, ob) => es.forEach((e) => { if (e.isIntersecting && !dropped) { dropped = true; dropSome(innerWidth < 600 ? 6 : 10); ob.disconnect(); } }), { threshold: .35 }).observe(finale);
+    $('#dropBtn').addEventListener('click', () => dropSome(3));
+    onFrame(finale, () => {
+      if (reduce) return;
+      const W = finale.clientWidth, H = finale.clientHeight;
+      STK.forEach((s) => {
+        if (grab !== s) {
+          s.vy += .7; s.x += s.vx; s.y += s.vy;
+          if (s.y + s.h > H - 6) { s.y = H - 6 - s.h; s.vy *= -.42; s.vx *= .86; if (Math.abs(s.vy) < 1.2) s.vy = 0; }
+          if (s.x < 0) { s.x = 0; s.vx *= -.6; }
+          if (s.x + s.w > W) { s.x = W - s.w; s.vx *= -.6; }
+        }
+        s.r = clamp(s.r + s.vx * .4, -35, 35);
+        s.el.style.transform = `translate(${s.x}px, ${s.y}px) rotate(${s.r}deg)`;
+      });
+    });
+
+    // ---- 13 · labels decode themselves ----
+    const GL = '!<>-_/[]{}=+*^?#%&';
+    const scramble = (el, ms = 650) => {
+      if (reduce || el.children.length) return;
+      const fin = el.dataset.t || (el.dataset.t = el.textContent);
+      const t0 = performance.now();
+      (function step(now) {
+        const p = Math.min(1, (now - t0) / ms);
+        el.textContent = [...fin].map((ch, i) => (ch === ' ' || i < p * fin.length ? ch : GL[(Math.random() * GL.length) | 0])).join('');
+        if (p < 1) requestAnimationFrame(step);
+      })(t0);
+    };
+    $$('.nav-links a').forEach((a) => a.addEventListener('pointerenter', () => scramble(a, 450)));
+    const tagIO = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { scramble(e.target); tagIO.unobserve(e.target); } }), { threshold: 1 });
+    $$('.tag').forEach((t) => tagIO.observe(t));
 
     if (fine && !reduce) {
       // ---- custom cursor ----
