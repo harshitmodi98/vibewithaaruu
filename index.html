@@ -664,6 +664,30 @@
       .vrow { overflow-x: auto; }
     }
 
+    /* ---------- 10K+ club ---------- */
+    .club-bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
+    .chips-f { display: inline-flex; gap: 6px; padding: 5px; border-radius: 999px; background: var(--glass); border: 1px solid var(--line); }
+    .fchip { border: 0; background: transparent; color: var(--muted); font-weight: 800; font-size: 14px; padding: 9px 16px; border-radius: 999px; cursor: pointer; transition: background .3s, color .3s; }
+    .fchip b { font-weight: 700; opacity: .7; margin-left: 4px; }
+    .fchip[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+    .club { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; }
+    .club.long-mode { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+    .cc { opacity: 0; transform: translateY(18px) scale(.98); animation: ccIn .6s var(--ease) forwards; animation-delay: calc(var(--i) * 40ms); }
+    @keyframes ccIn { to { opacity: 1; transform: none; } }
+    .cc .thumb { aspect-ratio: 9/14; }
+    .cc.cc-long .thumb { aspect-ratio: 16/9; }
+    #clubMore[hidden] { display: none; }
+    .cc .views-badge { position: absolute; z-index: 2; left: 12px; top: 12px; padding: 6px 11px; border-radius: 999px; font-size: 12px; font-weight: 800; background: var(--grad); color: #1a0c12; box-shadow: 0 6px 18px -6px rgba(255,95,162,.6); }
+    .cc .meta strong { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .club-more { display: flex; justify-content: center; margin-top: 22px; }
+    .club-empty { grid-column: 1 / -1; color: var(--muted); padding: 30px 0; }
+    @media (max-width: 480px) {
+      .club { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .club.long-mode { grid-template-columns: 1fr; }
+      .cc .meta { padding: 10px 12px 12px; }
+      .cc .meta strong { font-size: 13px; }
+    }
+
     /* ---------- responsive ---------- */
     @media (max-width: 1000px) {
       .series, .collabs, .ig { grid-template-columns: repeat(2, 1fr); }
@@ -741,7 +765,7 @@
       <header class="nav">
         <a class="brand" href="#top"><span class="mark" aria-hidden="true"><i></i></span> Vibe With Aaruu</a>
         <nav class="nav-links" id="navLinks" aria-label="Main">
-          <a href="#hits">Videos</a>
+          <a href="#club">Videos</a>
           <a href="#series">Series</a>
           <a href="#collab">Collabs</a>
           <a href="#work">Media kit</a>
@@ -844,33 +868,22 @@
       <div class="logos"><div class="logo-track"><span class="logo"><img src="https://www.google.com/s2/favicons?domain=paytm.com&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>Paytm</b></span><span class="logo"><img src="https://www.google.com/s2/favicons?domain=hollyland.com&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>Hollyland</b></span><span class="logo"><img src="https://www.google.com/s2/favicons?domain=myntra.com&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>Myntra</b></span><span class="logo"><img src="https://www.google.com/s2/favicons?domain=hrxbrand.com&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>HRX</b></span><span class="logo"><img src="https://www.google.com/s2/favicons?domain=campusshoes.com&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>Campus</b></span><span class="logo"><img src="https://www.google.com/s2/favicons?domain=marscosmetics.in&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>MARS Cosmetics</b></span><span class="logo"><img src="https://www.google.com/s2/favicons?domain=blueheavencosmetics.in&amp;sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" /><b>Blue Heaven</b></span><span class="logo"><i>M</i><b>Mokshima</b></span><span class="logo"><i>B</i><b>Brillare</b></span></div></div>
     </div>
 
-    <!-- MOST WATCHED -->
-    <section id="hits">
+    <!-- 10K+ CLUB (auto-updated) -->
+    <section id="club">
       <div class="wrap">
         <div class="head">
-          <div><div class="tag">Top 3 of all time</div><h2 class="split">Most <span class="serif">watched.</span></h2></div>
-          <p class="reveal">The three shorts that brought most of you here. Crores of views, and counting.</p>
+          <div><div class="tag">10K+ club · <span class="auto-pill"><span class="live-dot"></span> auto-updated daily</span></div><h2 class="split">Fan <span class="serif">favourites.</span></h2></div>
+          <p class="reveal" id="clubNote">Every short and vlog that crossed 10,000 views. Tap any one to watch it right here.</p>
         </div>
-        <div class="hits">
-          <a class="card hit tilt reveal" href="https://www.youtube.com/shorts/AUoMR9zm7pA" data-cursor="Play">
-            <div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/AUoMR9zm7pA/oar2.jpg" alt="A mother's sacrifice" /></div>
-            <span class="rank">01</span>
-            <div class="over"><div class="views grad-text">3.77 Cr<small>views</small></div><strong>A mother’s sacrifice that will leave you speechless</strong></div>
-            <span class="glare"></span>
-          </a>
-          <a class="card hit tilt reveal" style="--d:.1s" href="https://www.youtube.com/shorts/B5wpAdjEcB4" data-cursor="Play">
-            <div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/B5wpAdjEcB4/oar2.jpg" alt="Our first international flight" /></div>
-            <span class="rank">02</span>
-            <div class="over"><div class="views grad-text">1.33 Cr<small>views</small></div><strong>Our first international flight</strong></div>
-            <span class="glare"></span>
-          </a>
-          <a class="card hit tilt reveal" style="--d:.2s" href="https://www.youtube.com/shorts/7l2O_Bl3BAs" data-cursor="Play">
-            <div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/7l2O_Bl3BAs/oar2.jpg" alt="Bali's sacred cleansing ritual" /></div>
-            <span class="rank">03</span>
-            <div class="over"><div class="views grad-text">54 L<small>views</small></div><strong>We did Bali’s sacred cleansing ritual</strong></div>
-            <span class="glare"></span>
-          </a>
+        <div class="club-bar reveal">
+          <div class="chips-f" role="group" aria-label="Filter videos">
+            <button type="button" class="fchip" data-f="short" aria-pressed="true">Shorts <b id="cntShort"></b></button>
+            <button type="button" class="fchip" data-f="long" aria-pressed="false">Vlogs <b id="cntLong"></b></button>
+            <button type="button" class="fchip" data-f="all" aria-pressed="false">All <b id="cntAll"></b></button>
+          </div>
         </div>
+        <div class="club" id="club-grid"></div>
+        <div class="club-more"><button type="button" class="btn ghost" id="clubMore" hidden>Show more</button></div>
       </div>
     </section>
 
@@ -1278,7 +1291,7 @@
       if (!e.isIntersecting) return;
       links.forEach((a) => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
     }), { rootMargin: '-45% 0px -50% 0px' });
-    ['hits', 'series', 'collab', 'work', 'instagram', 'about'].forEach((id) => secObs.observe(document.getElementById(id)));
+    ['club', 'series', 'collab', 'work', 'instagram', 'about'].forEach((id) => secObs.observe(document.getElementById(id)));
 
     // ---- mobile menu ----
     const menuBtn = $('#menuBtn'), navLinks = $('#navLinks');
@@ -1354,6 +1367,37 @@
       reel.addEventListener('click', (e) => { if (moved) e.preventDefault(); }, true);
     }
 
+    // ---- 10K+ club: every video past 10,000 views, filterable ----
+    const clubGrid = $('#club-grid'), clubMore = $('#clubMore');
+    let CLUB = [], clubFilter = 'short', clubShown = 12;
+    const renderClub = () => {
+      const list = CLUB.filter((v) => clubFilter === 'all' || (clubFilter === 'short' ? v.short : !v.short));
+      clubGrid.classList.toggle('long-mode', clubFilter === 'long');
+      if (!list.length) { clubGrid.innerHTML = '<p class="club-empty">Fresh numbers load every morning. Check back soon.</p>'; clubMore.hidden = true; return; }
+      clubGrid.innerHTML = list.slice(0, clubShown).map((v, i) => {
+        const url = v.short ? `https://www.youtube.com/shorts/${v.id}` : `https://www.youtube.com/watch?v=${v.id}`;
+        const img = v.short ? `https://i.ytimg.com/vi/${v.id}/oar2.jpg` : `https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`;
+        return `<a class="card cc${v.short ? '' : ' cc-long'}" style="--i:${i % 12}" href="${url}" data-cursor="Play"><div class="thumb"><img loading="lazy" src="${img}" alt="" /></div><span class="views-badge">▶ ${fmt.short(v.views)} views</span><div class="meta"><strong>${esc(v.title || 'Watch on YouTube')}</strong><small>${v.short ? 'Short' : 'Full vlog'}</small></div></a>`;
+      }).join('');
+      clubMore.hidden = list.length <= clubShown;
+      clubMore.textContent = `Show more (${list.length - clubShown})`;
+    };
+    $$('.fchip').forEach((b) => b.addEventListener('click', () => {
+      clubFilter = b.dataset.f; clubShown = 12;
+      $$('.fchip').forEach((x) => x.setAttribute('aria-pressed', x === b));
+      renderClub();
+    }));
+    clubMore.addEventListener('click', () => { clubShown += 12; renderClub(); });
+    const setClub = (club) => {
+      CLUB = club || [];
+      $('#cntShort').textContent = CLUB.filter((v) => v.short).length || '';
+      $('#cntLong').textContent = CLUB.filter((v) => !v.short).length || '';
+      $('#cntAll').textContent = CLUB.length || '';
+      if (!CLUB.some((v) => v.short) && CLUB.length) { clubFilter = 'all'; $$('.fchip').forEach((x) => x.setAttribute('aria-pressed', x.dataset.f === 'all')); }
+      renderClub();
+    };
+    renderClub();
+
     // ---- live channel data (refreshed every morning by a GitHub Action) ----
     const fmt = {
       subs: (n) => n >= 1e6 ? +(n / 1e6).toFixed(1) + 'M' : +(n / 1e3).toFixed(1) + 'K',
@@ -1381,6 +1425,7 @@
         $('#statsNote').innerHTML = `<span class="live-dot"></span> Live from YouTube · refreshed every morning · last update ${when}`;
         $('#kitUpdated').textContent = `Auto-updated from YouTube · last update ${when}`;
       }
+      setClub(d.club);
       const vids = (d.latest || []).slice(0, 12);
       if (vids.length) {
         const now = Date.now();
