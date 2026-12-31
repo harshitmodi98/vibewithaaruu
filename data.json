@@ -1,66 +1,80 @@
 {
-  "updated": "2026-12-30T08:02:13Z",
+  "updated": "2026-12-31T08:01:45Z",
   "channel": {
     "subscribers": 66600,
-    "views": 58285255,
-    "videos": 287,
-    "avgRecentViews": 642
+    "views": 58289245,
+    "videos": 289,
+    "avgRecentViews": 870
   },
   "latest": [
+    {
+      "id": "WXQAas-wOZw",
+      "title": "Shimla Traffic Jam 🚦 Police Caught the Overtaker 👮",
+      "published": "2026-12-30T11:54:24+00:00",
+      "views": 2022,
+      "short": false
+    },
+    {
+      "id": "xXMWJOqTBzo",
+      "title": "Indore LIG Square Accident: Ran the Red Light, Broke His Leg 💔",
+      "published": "2026-12-30T09:19:21+00:00",
+      "views": 1283,
+      "short": false
+    },
     {
       "id": "oagzaxIoLD4",
       "title": "Kufri Shimla Vlog 2026 😱 Met Subscribers, Stuck on a Zipline & 16 KM = 2 Hours of Traffic | EP 07",
       "published": "2026-12-29T08:50:39+00:00",
-      "views": 66,
+      "views": 111,
       "short": false
     },
     {
       "id": "AvbJAXz1bSM",
       "title": "It was just a 1-second difference! 😳 Radisson Square Indore",
       "published": "2026-12-28T18:58:51+00:00",
-      "views": 1238,
-      "short": true
+      "views": 1252,
+      "short": false
     },
     {
       "id": "PenKba2wXDo",
       "title": "Ratlam to Shimla by Car 🚗 We Left the Day After Diwali!",
       "published": "2026-12-28T13:23:27+00:00",
-      "views": 1047,
-      "short": true
+      "views": 1053,
+      "short": false
     },
     {
       "id": "r-UtEY2Wi1I",
       "title": "11:11 Manifesting 2027 ✨ Dear Universe, Make These Lyrics True",
       "published": "2026-12-27T13:07:28+00:00",
-      "views": 1037,
-      "short": true
+      "views": 1042,
+      "short": false
     },
     {
       "id": "TkYlsz0NdNg",
       "title": "Dance Now, Freeze Later 🥶",
       "published": "2026-12-27T04:38:43+00:00",
-      "views": 1253,
-      "short": true
+      "views": 1264,
+      "short": false
     },
     {
       "id": "0vz3AQqJ9Jk",
       "title": "Jakhu Temple Shimla by Car 😱 Road Kitna Risky? Parking, Ropeway Price | XUV 7XO | EP 06",
       "published": "2026-12-26T13:38:02+00:00",
-      "views": 239,
+      "views": 244,
       "short": false
     },
     {
       "id": "6aFDVKQLVdc",
       "title": "10:30 PM in Shimla: Everything Closed?! ⚠️🌃",
       "published": "2026-12-26T07:09:07+00:00",
-      "views": 146,
-      "short": true
+      "views": 149,
+      "short": false
     },
     {
       "id": "dB43GUgqofo",
       "title": "Shimla Mall Road Night View 2026 🌃 Raat 10 Baje Khana Nahi Mila! Shopping & Food | EP 05",
       "published": "2026-12-25T07:12:50+00:00",
-      "views": 286,
+      "views": 289,
       "short": false
     },
     {
@@ -68,21 +82,21 @@
       "title": "What Is So Special About Spiti Valley? ❤️🏔️ #shorts",
       "published": "2026-12-24T11:27:48+00:00",
       "views": 558,
-      "short": true
+      "short": false
     },
     {
       "id": "AaaXFm54ZlQ",
       "title": "Delhi to Shimla by Road 🚙 | From Smog to the Mountains 🏔️ | XUV 7XO Family Road Trip | EP 04",
       "published": "2026-12-23T15:51:22+00:00",
-      "views": 558,
+      "views": 586,
       "short": false
     },
     {
       "id": "dhC5zOGkyV0",
       "title": "किसी दिन चलेंगे... वो दिन आज है 🏔️ Spiti Valley Road Trip #shorts",
       "published": "2026-12-23T05:23:15+00:00",
-      "views": 1027,
-      "short": true
+      "views": 1028,
+      "short": false
     },
     {
       "id": "CJ4iIh9u_GM",
@@ -96,21 +110,7 @@
       "title": "Went to DMart for bread, came back with a penguin 🐧😂 | Husband: Was that necessary?",
       "published": "2026-12-21T06:43:24+00:00",
       "views": 2836,
-      "short": true
-    },
-    {
-      "id": "ZqDSpKgSLco",
-      "title": "Tum Ho Toh 💙 | Bali Couple Edit | Saiyaara | Vishal Mishra, Hansika Pareek",
-      "published": "2026-12-18T15:01:59+00:00",
-      "views": 308,
       "short": false
-    },
-    {
-      "id": "lnKx8O9VN-M",
-      "title": "Wait for the Snowfall ❄️ He Did This for Her 🥹❤️",
-      "published": "2026-12-18T04:48:56+00:00",
-      "views": 1156,
-      "short": true
     }
   ],
   "club": [
@@ -140,7 +140,7 @@
     },
     {
       "id": "x2wdjq3MwNY",
-      "title": "You Stay Home, We're In The Snow! ❄️😂 | Funny Snow Trip Vlog",
+      "title": "You Stay Home, We're In The Snow! ❄️😂 | Funny Snow Trip Vlog, 15 thousand views - play Short",
       "views": 15373,
       "short": true
     }
@@ -183,7 +183,7 @@
     },
     "Ap_QSd28soA": {
       "short": true,
-      "title": "My Favourite Co-Passenger ❤️",
+      "title": "My Favourite Co-Passenger ❤️, 6.3 thousand views - play Short",
       "views": 6309
     },
     "r9ecvZ1LzsM": {
@@ -204,7 +204,7 @@
     "QCGHhoQ2gDQ": {
       "short": true,
       "title": "100% Certified Karungali Hanuman Necklace from Mokshima ✨🚩",
-      "views": 712
+      "views": 717
     },
     "uc8Rbaua3fU": {
       "short": true,
@@ -301,7 +301,7 @@
       "published": "2026-12-14T05:06:55+00:00"
     },
     "5J71zRcX2Xk": {
-      "title": "Peace in Spiti Valley ❤️ | Where Mountains Speak & Soul Finds Peace 🏔️✨",
+      "title": "Peace in Spiti Valley ❤️ | Where Mountains Speak & Soul Finds Peace 🏔️✨, 6.6 thousand views - play Short",
       "views": 6691,
       "short": true,
       "published": "2026-12-13T12:27:40+00:00"
@@ -313,7 +313,7 @@
       "published": "2026-12-12T12:40:00+00:00"
     },
     "x2wdjq3MwNY": {
-      "title": "You Stay Home, We're In The Snow! ❄️😂 | Funny Snow Trip Vlog",
+      "title": "You Stay Home, We're In The Snow! ❄️😂 | Funny Snow Trip Vlog, 15 thousand views - play Short",
       "views": 15373,
       "short": true,
       "published": "2026-12-12T05:51:49+00:00"
@@ -367,7 +367,7 @@
       "published": "2026-12-06T06:08:25+00:00"
     },
     "AKt5ERCmffA": {
-      "title": "All Love and Romance is a Lie 😂💔 | Funny Family Reel",
+      "title": "All Love and Romance is a Lie 😂💔 | Funny Family Reel, 4.3 thousand views - play Short",
       "views": 4329,
       "short": true,
       "published": "2026-12-05T08:57:00+00:00"
@@ -383,7 +383,7 @@
       "views": 1443
     },
     "BoEKScH1Jj4": {
-      "title": "2 Years of Us 🧿🧡 | Midnight Car Anniversary Celebration ✨",
+      "title": "2 Years of Us 🧿🧡 | Midnight Car Anniversary Celebration ✨, 8 thousand views - play Short",
       "short": true,
       "views": 8044
     },
@@ -403,7 +403,7 @@
       "views": 1279
     },
     "c1SChr3NDlI": {
-      "title": "Took the comfort zone crowd on an adventure 😂🏔️",
+      "title": "Took the comfort zone crowd on an adventure 😂🏔️, 3 thousand views - play Short",
       "short": true,
       "views": 3025
     },
@@ -414,7 +414,7 @@
     },
     "Zl5h3X6Fg5k": {
       "title": "Pahadon Mein Sunrise Dekha… Ye Feeling Kaise Batayein? 🥹🏔️ | Himachal Couple",
-      "views": 814,
+      "views": 815,
       "short": true
     },
     "qaQIpgsihqI": {
@@ -630,14 +630,14 @@
     },
     "dhC5zOGkyV0": {
       "title": "किसी दिन चलेंगे... वो दिन आज है 🏔️ Spiti Valley Road Trip #shorts, 1 thousand views - play Short",
-      "views": 1027,
+      "views": 1028,
       "short": true,
       "published": "2026-12-23T05:23:15+00:00"
     },
     "AaaXFm54ZlQ": {
       "title": "Delhi to Shimla by Road 🚙 | From Smog to the Mountains 🏔️ | XUV 7XO Family Road Trip | EP 04",
       "short": false,
-      "views": 558,
+      "views": 586,
       "published": "2026-12-23T15:51:22+00:00"
     },
     "wIfINMB2uUQ": {
@@ -649,50 +649,62 @@
     "dB43GUgqofo": {
       "title": "Shimla Mall Road Night View 2026 🌃 Raat 10 Baje Khana Nahi Mila! Shopping & Food | EP 05",
       "short": false,
-      "views": 286,
+      "views": 289,
       "published": "2026-12-25T07:12:50+00:00"
     },
     "6aFDVKQLVdc": {
       "title": "10:30 PM in Shimla: Everything Closed?! ⚠️🌃",
-      "views": 146,
+      "views": 149,
       "short": true,
       "published": "2026-12-26T07:09:07+00:00"
     },
     "TkYlsz0NdNg": {
       "title": "Dance Now, Freeze Later 🥶, 1.2 thousand views - play Short",
-      "views": 1253,
+      "views": 1264,
       "short": true,
       "published": "2026-12-27T04:38:43+00:00"
     },
     "0vz3AQqJ9Jk": {
       "title": "Jakhu Temple Shimla by Car 😱 Road Kitna Risky? Parking, Ropeway Price | XUV 7XO | EP 06",
       "short": false,
-      "views": 239,
+      "views": 244,
       "published": "2026-12-26T13:38:02+00:00"
     },
     "r-UtEY2Wi1I": {
       "title": "11:11 Manifesting 2027 ✨ Dear Universe, Make These Lyrics True, 1 thousand views - play Short",
-      "views": 1037,
+      "views": 1042,
       "short": true,
       "published": "2026-12-27T13:07:28+00:00"
     },
     "AvbJAXz1bSM": {
       "title": "It was just a 1-second difference! 😳 Radisson Square Indore, 1.2 thousand views - play Short",
-      "views": 1238,
+      "views": 1252,
       "short": true,
       "published": "2026-12-28T18:58:51+00:00"
     },
     "PenKba2wXDo": {
       "title": "Ratlam to Shimla by Car 🚗 We Left the Day After Diwali!, 1 thousand views - play Short",
-      "views": 1047,
+      "views": 1053,
       "short": true,
       "published": "2026-12-28T13:23:27+00:00"
     },
     "oagzaxIoLD4": {
       "title": "Kufri Shimla Vlog 2026 😱 Met Subscribers, Stuck on a Zipline & 16 KM = 2 Hours of Traffic | EP 07",
-      "views": 66,
+      "views": 111,
       "short": false,
       "published": "2026-12-29T08:50:39+00:00"
+    },
+    "WXQAas-wOZw": {
+      "title": "Shimla Traffic Jam 🚦 Police Caught the Overtaker 👮, 2 thousand views - play Short",
+      "views": 2022,
+      "short": true,
+      "published": "2026-12-30T11:54:24+00:00"
+    },
+    "xXMWJOqTBzo": {
+      "title": "Indore LIG Square Accident: Ran the Red Light, Broke His Leg 💔, 1.2 thousand views - play Short",
+      "views": 1283,
+      "short": true,
+      "published": "2026-12-30T09:19:21+00:00"
     }
   }
 }
